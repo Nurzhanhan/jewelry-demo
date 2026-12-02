@@ -1,0 +1,64 @@
+/*
+Theme Name: 18 Carat
+Description: Каталог ювелирных изделий с бриллиантами.
+Version: 1.0.0
+Requires PHP: 8.0
+Text Domain: carat18
+*/
+:root{--night:#151e29;--ink:#1a1f25;--mid:#60666b;--line:#dcdbd7;--paper:#fff;--tile:#f2f1ee;--velvet:#c8a67c;--gold:#b08d3c;--pad:clamp(16px,4vw,64px);--display:"Forum",Georgia,serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Golos Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}a{color:inherit}button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}h2{font-size:clamp(30px,3.6vw,48px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:20}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border:1px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none;transition:background .2s,color .2s}.btn:hover{background:transparent;color:var(--ink)}
+.btn.line{background:transparent;color:var(--ink)}.btn.line:hover{background:var(--ink);color:#fff}
+.link{text-underline-offset:5px;text-decoration-thickness:1px}
+/* header */
+.head{position:sticky;top:0;z-index:10;background:var(--paper);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 var(--pad);height:76px;border-bottom:1px solid var(--line)}
+.logo{font:400 30px/1 var(--display);letter-spacing:.09em;text-decoration:none;white-space:nowrap}.logo i{font-style:normal;color:var(--gold)}
+.head ul{list-style:none;margin:0;padding:0;display:flex;gap:28px}.head nav a,.tools a{text-decoration:none;font-size:15px;padding:10px 0;border-bottom:1px solid transparent}.head nav a:hover,.head nav [aria-current],.tools a:hover{border-color:var(--gold)}
+.tools{display:flex;justify-content:flex-end;gap:24px}.head b{font-weight:400}.head b:not(:empty)::before{content:" ("}.head b:not(:empty)::after{content:")"}.head .m{display:none}
+.burger{display:none;background:none;border:0;padding:12px 0;justify-self:start}
+/* hero */
+.hero{background:var(--night);color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:min(760px,calc(100svh - 76px));overflow:hidden}
+.hero div{align-self:end;padding:0 0 clamp(40px,7vw,96px) var(--pad);position:relative}.hero h1{font-size:clamp(42px,6vw,88px);line-height:1}.hero p{max-width:34ch;color:#c8cfd6;font-size:18px;margin:24px 0 34px}
+.hero .btn{background:#fff;color:var(--night);border-color:#fff}.hero .btn:hover{background:transparent;color:#fff}.hero .link{margin-left:24px;white-space:nowrap}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+section.s{padding:clamp(56px,8vw,112px) var(--pad)}.sh{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin-bottom:clamp(24px,3vw,44px)}
+/* carat scale */
+.scale{border-bottom:1px solid var(--line)}.scale .sh p{max-width:46ch;margin:0;color:var(--mid)}
+.scale ul{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(112px,1fr);overflow-x:auto}
+.scale a{display:flex;flex-direction:column;align-items:center;text-decoration:none;padding:16px 4px;text-align:center}.scale i{height:104px;display:flex;align-items:flex-end;margin-bottom:18px}.scale svg{display:block;stroke:var(--ink);fill:none;stroke-width:.7;transition:stroke .2s}.scale a:hover svg{stroke:var(--gold)}
+.scale b{font:400 26px/1 var(--display);border-top:1px solid var(--line);padding-top:18px;width:100%}.scale span{font-size:14px;color:var(--mid);margin-top:8px}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:44px 20px;list-style:none;margin:0;padding:0}
+.card{position:relative}.card>a{text-decoration:none;display:block}.card figure{margin:0 0 16px;background:var(--tile);aspect-ratio:1;overflow:hidden;position:relative}.card img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}.card img+img{position:absolute;inset:0;opacity:0}
+@media(hover:hover){.card:hover img+img{opacity:1}}
+.card h3{font:500 16px/1.4 "Golos Text",sans-serif}.card p{margin:4px 0 0;color:var(--mid);font-size:15px}.card .p{color:var(--ink)}.card s{color:var(--mid);margin-left:8px}
+.fav{position:absolute;top:6px;right:6px;width:44px;height:44px;border:0;background:none;display:grid;place-items:center}.fav svg{width:22px;fill:none;stroke:var(--ink);stroke-width:1.4}.fav[aria-pressed=true] svg{fill:var(--ink)}
+/* signets */
+.velvet{background:var(--velvet);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:var(--pad);padding:clamp(32px,5vw,72px) var(--pad)}.velvet img{max-height:620px;width:100%;object-fit:contain;filter:drop-shadow(0 34px 30px rgb(80 50 20/.35))}.velvet p{max-width:40ch;font-size:18px;margin:20px 0 30px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad)}.visit p{margin:0 0 24px;font-size:18px;max-width:40ch}
+/* catalogue */
+.crumbs{font-size:14px;color:var(--mid);padding:24px var(--pad) 0}.page-h{padding:32px var(--pad) 28px}.page-h h1{font-size:clamp(38px,5vw,64px)}
+.cats{display:flex;flex-wrap:wrap;gap:6px 26px;list-style:none;padding:0;margin:22px 0 0}.cats a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent;display:block}.cats [aria-current],.cats a:hover{border-color:var(--gold)}
+.filters{display:flex;flex-wrap:wrap;gap:12px 28px;padding:14px var(--pad);border-block:1px solid var(--line);align-items:center}.filters label{font-size:14px;color:var(--mid)}.filters select{border:0;background:none;color:var(--ink);font-size:15px;padding:10px 4px;max-width:200px}.filters output{margin-left:auto;font-size:14px;color:var(--mid)}
+.list{padding:36px var(--pad) 96px}.none{padding:40px 0;font-size:18px}
+/* product */
+.prod{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);padding:24px var(--pad) 80px}.shots{display:grid;gap:12px;align-content:start}.shots img{width:100%;background:var(--tile)}
+.buy{position:sticky;top:100px;align-self:start}.buy h1{font-size:clamp(32px,3.4vw,46px)}.sku{font-size:14px;color:var(--mid);margin:10px 0 0}.cost{font-size:26px;margin:22px 0}.cost s{font-size:18px;color:var(--mid);margin-left:10px}
+.acts{display:grid;gap:10px;margin:24px 0}.buy .fav{position:static;width:auto;display:inline-flex;gap:10px;align-items:center;height:44px;padding:0}
+.spec{margin:28px 0;border-top:1px solid var(--line)}.spec div{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line)}.spec dt{color:var(--mid)}.spec dd{margin:0;text-align:right}
+.vars{list-style:none;margin:10px 0 0;padding:0;max-height:330px;overflow:auto;border:1px solid var(--line)}.vars a{display:grid;grid-template-columns:72px 1fr auto;gap:10px;padding:12px 14px;text-decoration:none;font-size:15px;border-left:3px solid transparent}.vars li+li{border-top:1px solid var(--line)}.vars a:hover{background:var(--tile)}.vars [aria-current]{border-color:var(--gold);background:var(--tile)}.vars span{color:var(--mid)}.buy h2{font:500 16px/1.4 "Golos Text",sans-serif}
+/* request, pages */
+.text{max-width:760px;padding:0 var(--pad) 96px;font-size:18px}.text h2{margin:40px 0 12px;font-size:30px}
+.req{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:var(--pad);padding:0 var(--pad) 96px}.req ul{list-style:none;margin:0;padding:0}.req li{display:grid;grid-template-columns:110px 1fr auto;gap:20px;padding:18px 0;border-top:1px solid var(--line);align-items:start}.req li img{background:var(--tile)}.req li p{margin:4px 0 0;color:var(--mid);font-size:15px}.req li a{text-decoration:none}.req li button{border:0;background:none;padding:10px 0;text-decoration:underline;text-underline-offset:4px;font-size:14px}
+.req form label{display:block;margin-bottom:16px;font-size:15px}.req input,.req textarea{display:block;width:100%;margin-top:6px;padding:13px;border:1px solid #8b9095;background:#fff;border-radius:0}.req .sum{font-size:22px}
+.foot{background:var(--night);color:#c8cfd6;padding:64px var(--pad) 32px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}.foot .logo{color:#fff}.foot ul{list-style:none;margin:0;padding:0}.foot a{text-decoration:none;display:inline-block;padding:5px 0}.foot a:hover{color:#fff}.foot small{grid-column:1/-1;border-top:1px solid #2f3b48;padding-top:22px}
+@media(max-width:900px){
+.burger{display:block}.head{height:64px}.logo{font-size:24px}.head nav{display:none;position:absolute;inset:64px 0 auto;background:#fff;padding:12px var(--pad) 24px;border-bottom:1px solid var(--line)}.head nav.open{display:block}.head nav ul{flex-direction:column;gap:0}.head nav a{display:block;font-size:18px;padding:13px 0}.head .m{display:block}.tools .d{display:none}
+.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero img{order:-1;aspect-ratio:1}.hero div{padding:0 var(--pad) 48px;margin-top:-30px}.hero .link{display:inline-block;margin:18px 0 0}.hero .btn{display:flex}
+.velvet,.visit,.prod,.req,.foot{grid-template-columns:minmax(0,1fr)}.buy{position:static}.grid{grid-template-columns:1fr 1fr;gap:30px 10px}.card h3,.card p{font-size:14px}.card s{display:block;margin:0}.filters{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}.filters label{display:flex;flex-direction:column;min-width:0}.filters select{padding:8px 0;width:100%;max-width:100%}.filters output{margin:0}.prod{padding-top:12px}.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.shots img{flex:0 0 88%;scroll-snap-align:start}.shots img:only-child{flex-basis:100%}.req li{grid-template-columns:80px 1fr}.req li button{grid-column:2;justify-self:start;padding:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
